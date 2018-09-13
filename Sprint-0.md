@@ -8,6 +8,7 @@ Configurar ambiente de desenvolvimento e executar a aplicação.
 ### Issues FrontEnd:
 
 #1 Corrigir a integração contínua do repositório no Travis  
+#2 Utilizar contêiner para o ambiente da aplicação com o Docker
 #3 Corrigir documentação do README  
 #4 Corrigir o code review no Code Climate  
 #5 Criar o Code of Conduct   
@@ -16,6 +17,7 @@ Configurar ambiente de desenvolvimento e executar a aplicação.
 ### Issues BackEnd:
 
 #1 Corrigir a integração contínua do repositório no Travis  
+#2 Utilizar contêiner para o ambiente da aplicação com o Docker
 #3 Corrigir documentação do README  
 #4 Corrigir o code review no Code Climate  
 #5 Criar o Code of Conduct   
