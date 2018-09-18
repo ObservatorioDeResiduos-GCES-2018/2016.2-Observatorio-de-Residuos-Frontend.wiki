@@ -35,3 +35,14 @@ Configurar ambiente de desenvolvimento e executar a aplicação.
 |#4|:x:|:heavy_check_mark:|
 |#5|:heavy_check_mark:|-|
 |#6|:heavy_check_mark:|-|
+
+#### Backend
+
+| ID|  Entregue  |   Dívida  |  
+|:---:|:---:|:---:|
+|#1|:x: | :heavy_check_mark: | 
+|#2|:x: | :heavy_check_mark: |
+|#3|:heavy_check_mark:|-|
+|#4|:x:|:heavy_check_mark:|
+|#5|:heavy_check_mark:|-|
+|#6|:heavy_check_mark:|-|
