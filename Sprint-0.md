@@ -22,3 +22,16 @@ Configurar ambiente de desenvolvimento e executar a aplicação.
 #4 Corrigir o code review no Code Climate  
 #5 Criar o Code of Conduct   
 #6 Criar o contributing  
+
+### Resultados
+
+#### Frontend
+
+| ID|  Entregue  |   Dívida  |  
+|:---:|:---:|:---:|
+|#1|:heavy_check_mark: | - | 
+|#2|:heavy_check_mark: | - |
+|#3|:heavy_check_mark:|-|
+|#4|:x:|:heavy_check_mark:|
+|#5|:heavy_check_mark:|-|
+|#6|:heavy_check_mark:|-|
