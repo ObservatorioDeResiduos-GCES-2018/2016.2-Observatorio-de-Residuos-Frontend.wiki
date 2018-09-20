@@ -15,7 +15,7 @@ Configurar ambiente de desenvolvimento e executar a aplicação.
 #2 Utilizar contêiner para o ambiente da aplicação com o Docker
 #4 Corrigir o code review no Code Climate  
 
-### Resultados (parcial)
+### Resultados 
 
 #### Frontend
 
